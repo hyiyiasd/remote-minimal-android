@@ -1,0 +1,16 @@
+.tools/
+build/
+dist/
+.gradle/
+.idea/
+*.apk
+*.aab
+*.keystore
+*.jks
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+*.iml
+local.properties
